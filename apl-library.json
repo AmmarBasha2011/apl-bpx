@@ -1,0 +1,20 @@
+{
+  "name": "bpx",
+  "package": "bpx",
+  "version": "1.0.0",
+  "title": "مكتبة bpx للغة APL",
+  "description": "مكتبة bpx للغة APL. كلمات عربية للغة APL تلف حزمة bpx.",
+  "entry": "bpx_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bpx"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bpx"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bpx"
+}
